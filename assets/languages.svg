@@ -17,15 +17,15 @@
     <text x="834" y="88" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace" font-size="12" fill="#8397AC">27.3%</text>
   </g>
   <g>
-    <text x="26" y="115" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace" font-size="12.5" fill="#C9D1D9">TypeScript</text>
+    <text x="26" y="115" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace" font-size="12.5" fill="#C9D1D9">HTML</text>
     <rect x="130" y="104" width="634" height="13" rx="6.5" fill="#0E2840"/>
-    <rect x="130" y="104" width="115" height="13" rx="6.5" fill="#3178C6"/>
+    <rect x="130" y="104" width="115" height="13" rx="6.5" fill="#E34C26"/>
     <text x="834" y="115" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace" font-size="12" fill="#8397AC">18.2%</text>
   </g>
   <g>
-    <text x="26" y="142" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace" font-size="12.5" fill="#C9D1D9">HTML</text>
+    <text x="26" y="142" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace" font-size="12.5" fill="#C9D1D9">TypeScript</text>
     <rect x="130" y="131" width="634" height="13" rx="6.5" fill="#0E2840"/>
-    <rect x="130" y="131" width="115" height="13" rx="6.5" fill="#E34C26"/>
+    <rect x="130" y="131" width="115" height="13" rx="6.5" fill="#3178C6"/>
     <text x="834" y="142" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'Cascadia Code',Consolas,monospace" font-size="12" fill="#8397AC">18.2%</text>
   </g>
   <g>
